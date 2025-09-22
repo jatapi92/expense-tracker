@@ -1,0 +1,31 @@
+# .gitignore
+
+# Środowiska Python
+venv/
+.venv/
+env/
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Instalacja pip
+pip-wheel-metadata/
+
+# Środowiska IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logi
+*.log
+
+# Systemy operacyjne
+.DS_Store
+Thumbs.db
+
+# Lokalne pliki bazy danych
+*.db
+*.sqlite3

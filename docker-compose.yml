@@ -1,0 +1,13 @@
+version: "3.9"
+
+services:
+  expense-tracker:
+    build: .
+    container_name: expense-tracker
+    ports:
+      - "8501:8501"
+    volumes:
+      - ./data:/app/data   # katalog hosta na dane SQLite
+    environment:
+      - PYTHONUNBUFFERED=1
+    command: streamlit run Home.py --server.port=8501 --server.address=0.0.0.0
